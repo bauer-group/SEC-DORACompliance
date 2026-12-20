@@ -39,7 +39,7 @@
     "linkinator": "^8.0.2",
     "lint-staged": "^17.7.0",
     "markdownlint-cli2": "^0.24.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "vitepress": "^1.6.4",
     "vitepress-plugin-rss": "^0.4.6"
   }
